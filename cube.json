@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-07-27 18:45",
+ "generated_utc": "2026-07-27 19:01",
  "snapshot": "2026-07-13",
  "libraries": [
   "datalib",
@@ -16,6 +16,3103 @@
   "in_b": 151761117804,
   "off_n": 77618,
   "off_b": 867977098571
+ },
+ "audience": "public",
+ "detail": {
+  "kind|Data": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 31114
+    },
+    {
+     "k": "datalib-edu",
+     "n": 20804
+    },
+    {
+     "k": "datalib",
+     "n": 3458
+    },
+    {
+     "k": "datalib-hlt",
+     "n": 621
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 49500
+    },
+    {
+     "k": "IPUMS",
+     "n": 3456
+    },
+    {
+     "k": "GLAD",
+     "n": 2386
+    },
+    {
+     "k": "HLT",
+     "n": 621
+    }
+   ],
+   "p50": 1424859,
+   "p95": 36242623,
+   "max": 10616081285,
+   "eg": []
+  },
+  "section|Data": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 20192
+    },
+    {
+     "k": "datalib",
+     "n": 2629
+    },
+    {
+     "k": "datalib-hlt",
+     "n": 621
+    },
+    {
+     "k": "datalib-nut",
+     "n": 274
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 18339
+    },
+    {
+     "k": "GLAD",
+     "n": 2391
+    },
+    {
+     "k": "IPUMS",
+     "n": 2365
+    },
+    {
+     "k": "HLT",
+     "n": 621
+    }
+   ],
+   "p50": 2447948,
+   "p95": 29858990,
+   "max": 10616081285,
+   "eg": []
+  },
+  "format|Original": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 8466
+    },
+    {
+     "k": "datalib",
+     "n": 271
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 8730
+    },
+    {
+     "k": "IPUMS",
+     "n": 7
+    }
+   ],
+   "p50": 1025997,
+   "p95": 13463837,
+   "max": 6636778376,
+   "eg": []
+  },
+  "coll|Unharmonized": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 55683
+    },
+    {
+     "k": "datalib-edu",
+     "n": 21669
+    },
+    {
+     "k": "datalib",
+     "n": 266
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 77618
+    }
+   ],
+   "p50": 684216,
+   "p95": 29490014,
+   "max": 6636778376,
+   "eg": []
+  },
+  "ext|.sav": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 6667
+    },
+    {
+     "k": "datalib-nut",
+     "n": 5763
+    },
+    {
+     "k": "datalib",
+     "n": 7
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 12430
+    },
+    {
+     "k": "IPUMS",
+     "n": 7
+    }
+   ],
+   "p50": 1251398,
+   "p95": 16035252,
+   "max": 5078411548,
+   "eg": []
+  },
+  "ext|.xlsx": {
+   "libs": [
+    {
+     "k": "datalib",
+     "n": 1088
+    },
+    {
+     "k": "datalib-nut",
+     "n": 672
+    },
+    {
+     "k": "datalib-edu",
+     "n": 428
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1100
+    },
+    {
+     "k": "IPUMS",
+     "n": 1088
+    }
+   ],
+   "p50": 91148,
+   "p95": 5619961,
+   "max": 247952954,
+   "eg": []
+  },
+  "kind|Code": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 4665
+    },
+    {
+     "k": "datalib-edu",
+     "n": 745
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 5410
+    }
+   ],
+   "p50": 44119,
+   "p95": 469009,
+   "max": 4013343,
+   "eg": []
+  },
+  "ext|.sps": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 636
+    },
+    {
+     "k": "datalib-edu",
+     "n": 376
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1012
+    }
+   ],
+   "p50": 4252,
+   "p95": 83357,
+   "max": 1296452,
+   "eg": []
+  },
+  "section|Unstructured": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 55429
+    },
+    {
+     "k": "datalib-edu",
+     "n": 823
+    },
+    {
+     "k": "datalib",
+     "n": 18
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 56200
+    },
+    {
+     "k": "IPUMS",
+     "n": 16
+    },
+    {
+     "k": "HAD",
+     "n": 15
+    },
+    {
+     "k": "DSES",
+     "n": 15
+    }
+   ],
+   "p50": 562483,
+   "p95": 33522893,
+   "max": 5213125543,
+   "eg": []
+  },
+  "format|-": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 55703
+    },
+    {
+     "k": "datalib-edu",
+     "n": 6344
+    },
+    {
+     "k": "datalib",
+     "n": 1483
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 59604
+    },
+    {
+     "k": "GLAD",
+     "n": 2391
+    },
+    {
+     "k": "IPUMS",
+     "n": 1481
+    },
+    {
+     "k": "HAD",
+     "n": 15
+    }
+   ],
+   "p50": 520704,
+   "p95": 33167634,
+   "max": 8917690776,
+   "eg": []
+  },
+  "kind|Documentation": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 5589
+    },
+    {
+     "k": "datalib-edu",
+     "n": 2121
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 7710
+    }
+   ],
+   "p50": 138073,
+   "p95": 2559295,
+   "max": 154353250,
+   "eg": []
+  },
+  "ext|.docx": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 533
+    },
+    {
+     "k": "datalib-edu",
+     "n": 231
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 764
+    }
+   ],
+   "p50": 114568,
+   "p95": 976956,
+   "max": 11600660,
+   "eg": []
+  },
+  "section|Documentation": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 3022
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 3022
+    }
+   ],
+   "p50": 190661,
+   "p95": 4376663,
+   "max": 154353250,
+   "eg": []
+  },
+  "ext|.pdf": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 1775
+    },
+    {
+     "k": "datalib-nut",
+     "n": 1423
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 3198
+    }
+   ],
+   "p50": 359390,
+   "p95": 5877093,
+   "max": 154353250,
+   "eg": []
+  },
+  "format|Stata": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 9278
+    },
+    {
+     "k": "datalib",
+     "n": 2358
+    },
+    {
+     "k": "datalib-hlt",
+     "n": 621
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 9278
+    },
+    {
+     "k": "IPUMS",
+     "n": 2358
+    },
+    {
+     "k": "HLT",
+     "n": 621
+    }
+   ],
+   "p50": 3972938,
+   "p95": 29304230,
+   "max": 10616081285,
+   "eg": []
+  },
+  "ext|.dta": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 17571
+    },
+    {
+     "k": "datalib-edu",
+     "n": 11788
+    },
+    {
+     "k": "datalib",
+     "n": 2359
+    },
+    {
+     "k": "datalib-hlt",
+     "n": 621
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 26940
+    },
+    {
+     "k": "GLAD",
+     "n": 2386
+    },
+    {
+     "k": "IPUMS",
+     "n": 2358
+    },
+    {
+     "k": "HLT",
+     "n": 621
+    }
+   ],
+   "p50": 2762803,
+   "p95": 46068618,
+   "max": 10616081285,
+   "eg": []
+  },
+  "ext|.xls": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1852
+    },
+    {
+     "k": "datalib-edu",
+     "n": 427
+    },
+    {
+     "k": "datalib",
+     "n": 3
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2279
+    },
+    {
+     "k": "IPUMS",
+     "n": 3
+    }
+   ],
+   "p50": 86528,
+   "p95": 1397760,
+   "max": 171609088,
+   "eg": []
+  },
+  "coll|GLAD": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 2391
+    }
+   ],
+   "colls": [
+    {
+     "k": "GLAD",
+     "n": 2391
+    }
+   ],
+   "p50": 5974743,
+   "p95": 71623132,
+   "max": 8917690776,
+   "eg": []
+  },
+  "ext|.csv": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1326
+    },
+    {
+     "k": "datalib-edu",
+     "n": 275
+    },
+    {
+     "k": "datalib",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1602
+    }
+   ],
+   "p50": 976503,
+   "p95": 143142550,
+   "max": 4918654742,
+   "eg": []
+  },
+  "ext|.doc": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2834
+    },
+    {
+     "k": "datalib-edu",
+     "n": 96
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2930
+    }
+   ],
+   "p50": 99840,
+   "p95": 589797,
+   "max": 3869536,
+   "eg": []
+  },
+  "ext|.do": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1293
+    },
+    {
+     "k": "datalib-edu",
+     "n": 74
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1367
+    }
+   ],
+   "p50": 156002,
+   "p95": 619887,
+   "max": 1268178,
+   "eg": []
+  },
+  "ext|.txt": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 463
+    },
+    {
+     "k": "datalib-edu",
+     "n": 154
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 617
+    }
+   ],
+   "p50": 240840,
+   "p95": 67575552,
+   "max": 6636778376,
+   "eg": []
+  },
+  "ext|.xml": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 15
+    },
+    {
+     "k": "datalib-edu",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 16
+    }
+   ],
+   "p50": 106997,
+   "p95": 1616127,
+   "max": 3356773,
+   "eg": []
+  },
+  "kind|Archive": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 4838
+    },
+    {
+     "k": "datalib",
+     "n": 267
+    },
+    {
+     "k": "datalib-edu",
+     "n": 155
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 5232
+    },
+    {
+     "k": "PUF",
+     "n": 10
+    },
+    {
+     "k": "SHIP",
+     "n": 7
+    },
+    {
+     "k": "GLAD",
+     "n": 5
+    }
+   ],
+   "p50": 4738018,
+   "p95": 89730429,
+   "max": 2804740605,
+   "eg": []
+  },
+  "ext|.zip": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 4651
+    },
+    {
+     "k": "datalib",
+     "n": 267
+    },
+    {
+     "k": "datalib-edu",
+     "n": 150
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 5040
+    },
+    {
+     "k": "PUF",
+     "n": 10
+    },
+    {
+     "k": "SHIP",
+     "n": 7
+    },
+    {
+     "k": "GLAD",
+     "n": 5
+    }
+   ],
+   "p50": 4725174,
+   "p95": 89687546,
+   "max": 2804740605,
+   "eg": []
+  },
+  "section|Programs": {
+   "libs": [
+    {
+     "k": "datalib",
+     "n": 1465
+    },
+    {
+     "k": "datalib-edu",
+     "n": 57
+    }
+   ],
+   "colls": [
+    {
+     "k": "IPUMS",
+     "n": 1465
+    },
+    {
+     "k": "Unharmonized",
+     "n": 57
+    }
+   ],
+   "p50": 20488,
+   "p95": 207066,
+   "max": 44157860,
+   "eg": []
+  },
+  "ext|.r": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 29
+    },
+    {
+     "k": "datalib-edu",
+     "n": 18
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 47
+    }
+   ],
+   "p50": 17243,
+   "p95": 41643,
+   "max": 144000,
+   "eg": []
+  },
+  "ext|.sas": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 192
+    },
+    {
+     "k": "datalib-nut",
+     "n": 160
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 352
+    }
+   ],
+   "p50": 8629,
+   "p95": 148780,
+   "max": 1001021,
+   "eg": []
+  },
+  "kind|Other": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 9484
+    },
+    {
+     "k": "datalib",
+     "n": 387
+    },
+    {
+     "k": "datalib-edu",
+     "n": 264
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 9748
+    },
+    {
+     "k": "IPUMS",
+     "n": 387
+    }
+   ],
+   "p50": 439057,
+   "p95": 5095685,
+   "max": 1224863744,
+   "eg": []
+  },
+  "ext|.ods": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 10
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 10
+    }
+   ],
+   "p50": 99538,
+   "p95": 2223396,
+   "max": 23552647,
+   "eg": []
+  },
+  "ext|.csaplan": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 28
+    },
+    {
+     "k": "datalib-edu",
+     "n": 14
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 42
+    }
+   ],
+   "p50": 577,
+   "p95": 1292,
+   "max": 1298,
+   "eg": []
+  },
+  "ext|.tmp": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 852672179,
+   "p95": 852672179,
+   "max": 852672179,
+   "eg": []
+  },
+  "ext|.dct": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1390
+    },
+    {
+     "k": "datalib-edu",
+     "n": 85
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1475
+    }
+   ],
+   "p50": 27241,
+   "p95": 197064,
+   "max": 517917,
+   "eg": []
+  },
+  "ext|.msg": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 44
+    },
+    {
+     "k": "datalib-edu",
+     "n": 8
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 52
+    }
+   ],
+   "p50": 235520,
+   "p95": 4039680,
+   "max": 6891520,
+   "eg": []
+  },
+  "ext|.pptx": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 12
+    },
+    {
+     "k": "datalib-nut",
+     "n": 12
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 24
+    }
+   ],
+   "p50": 335563,
+   "p95": 1553858,
+   "max": 39524096,
+   "eg": []
+  },
+  "ext|.rar": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 124
+    },
+    {
+     "k": "datalib-edu",
+     "n": 4
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 128
+    }
+   ],
+   "p50": 9282102,
+   "p95": 81609711,
+   "max": 335725839,
+   "eg": []
+  },
+  "format|Other": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 6
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 6
+    }
+   ],
+   "p50": 329136,
+   "p95": 7274776,
+   "max": 8064964,
+   "eg": []
+  },
+  "ext|.ppt": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 505344,
+   "p95": 505344,
+   "max": 505344,
+   "eg": []
+  },
+  "ext|.gif": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 45
+    },
+    {
+     "k": "datalib-edu",
+     "n": 3
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 48
+    }
+   ],
+   "p50": 1080,
+   "p95": 1640,
+   "max": 97306,
+   "eg": []
+  },
+  "ext|.xlsm": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2
+    }
+   ],
+   "p50": 2644212,
+   "p95": 2644212,
+   "max": 2661947,
+   "eg": []
+  },
+  "ext|.dbf": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 141
+    },
+    {
+     "k": "datalib-edu",
+     "n": 52
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 193
+    }
+   ],
+   "p50": 703143,
+   "p95": 13815416,
+   "max": 612787303,
+   "eg": []
+  },
+  "ext|.sdb": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 107
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 107
+    }
+   ],
+   "p50": 155044,
+   "p95": 344710,
+   "max": 616294,
+   "eg": []
+  },
+  "ext|.lnk": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2
+    }
+   ],
+   "p50": 910,
+   "p95": 910,
+   "max": 911,
+   "eg": []
+  },
+  "ext|.rds": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 9
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 9
+    }
+   ],
+   "p50": 2098412,
+   "p95": 9691892,
+   "max": 15730339,
+   "eg": []
+  },
+  "kind|Log": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 13
+    },
+    {
+     "k": "datalib-edu",
+     "n": 5
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 18
+    }
+   ],
+   "p50": 7500,
+   "p95": 453172,
+   "max": 687683,
+   "eg": []
+  },
+  "ext|.log": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 13
+    },
+    {
+     "k": "datalib-edu",
+     "n": 5
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 18
+    }
+   ],
+   "p50": 7500,
+   "p95": 453172,
+   "max": 687683,
+   "eg": []
+  },
+  "ext|.jpg": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 19
+    },
+    {
+     "k": "datalib-edu",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 21
+    }
+   ],
+   "p50": 70982,
+   "p95": 355612,
+   "max": 459071,
+   "eg": []
+  },
+  "coll|HAD": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 15
+    }
+   ],
+   "colls": [
+    {
+     "k": "HAD",
+     "n": 15
+    }
+   ],
+   "p50": 7411811,
+   "p95": 89974649,
+   "max": 129814225,
+   "eg": []
+  },
+  "ext|.partial": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 4
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 4
+    }
+   ],
+   "p50": 82230,
+   "p95": 82230,
+   "max": 82230,
+   "eg": []
+  },
+  "ext|.html": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 644
+    },
+    {
+     "k": "datalib-edu",
+     "n": 4
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 648
+    }
+   ],
+   "p50": 320,
+   "p95": 720,
+   "max": 473862,
+   "eg": []
+  },
+  "ext|(none)": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 17
+    },
+    {
+     "k": "datalib-edu",
+     "n": 7
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 24
+    }
+   ],
+   "p50": 148711,
+   "p95": 3033403,
+   "max": 34807656,
+   "eg": []
+  },
+  "ext|.png": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 29
+    },
+    {
+     "k": "datalib-edu",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 31
+    }
+   ],
+   "p50": 13031,
+   "p95": 16435,
+   "max": 28441,
+   "eg": []
+  },
+  "ext|.css": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 10
+    },
+    {
+     "k": "datalib-nut",
+     "n": 7
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 17
+    }
+   ],
+   "p50": 8414,
+   "p95": 24672,
+   "max": 33440,
+   "eg": []
+  },
+  "ext|.download": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 29
+    },
+    {
+     "k": "datalib-nut",
+     "n": 14
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 43
+    }
+   ],
+   "p50": 13949,
+   "p95": 92633,
+   "max": 210710,
+   "eg": []
+  },
+  "ext|.7z": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 63
+    },
+    {
+     "k": "datalib-edu",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 64
+    }
+   ],
+   "p50": 3390553,
+   "p95": 41751430,
+   "max": 240414530,
+   "eg": []
+  },
+  "ext|.sas7bdat": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2312
+    },
+    {
+     "k": "datalib-edu",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2314
+    }
+   ],
+   "p50": 357376,
+   "p95": 31130624,
+   "max": 1093056000,
+   "eg": []
+  },
+  "ext|.cdt": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 13
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 13
+    }
+   ],
+   "p50": 283376,
+   "p95": 981176,
+   "max": 1227100,
+   "eg": []
+  },
+  "coll|ESCS": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "ESCS",
+     "n": 2
+    }
+   ],
+   "p50": 6340,
+   "p95": 6340,
+   "max": 6343,
+   "eg": []
+  },
+  "coll|MEAN": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "MEAN",
+     "n": 2
+    }
+   ],
+   "p50": 6403,
+   "p95": 6403,
+   "max": 12171,
+   "eg": []
+  },
+  "coll|DSES": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 15
+    }
+   ],
+   "colls": [
+    {
+     "k": "DSES",
+     "n": 15
+    }
+   ],
+   "p50": 17587,
+   "p95": 38515,
+   "max": 73395,
+   "eg": []
+  },
+  "ext|.dat": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 1051
+    },
+    {
+     "k": "datalib-nut",
+     "n": 676
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1727
+    }
+   ],
+   "p50": 470003,
+   "p95": 8211739,
+   "max": 2342828513,
+   "eg": []
+  },
+  "ext|.htm": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 30
+    },
+    {
+     "k": "datalib-edu",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 32
+    }
+   ],
+   "p50": 7283,
+   "p95": 55426,
+   "max": 277238,
+   "eg": []
+  },
+  "coll|HLT": {
+   "libs": [
+    {
+     "k": "datalib-hlt",
+     "n": 621
+    }
+   ],
+   "colls": [
+    {
+     "k": "HLT",
+     "n": 621
+    }
+   ],
+   "p50": 1504309,
+   "p95": 5200843,
+   "max": 28094243,
+   "eg": []
+  },
+  "ext|.ps1": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2
+    }
+   ],
+   "p50": 4788,
+   "p95": 4788,
+   "max": 5375,
+   "eg": []
+  },
+  "ext|.rtf": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 113
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 113
+    }
+   ],
+   "p50": 121804,
+   "p95": 565392,
+   "max": 2524741,
+   "eg": []
+  },
+  "ext|.frq": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2176
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2176
+    }
+   ],
+   "p50": 2305834,
+   "p95": 6479624,
+   "max": 119079790,
+   "eg": []
+  },
+  "ext|.frw": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2142
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2142
+    }
+   ],
+   "p50": 2332897,
+   "p95": 6479517,
+   "max": 119079790,
+   "eg": []
+  },
+  "ext|.map": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2684
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2684
+    }
+   ],
+   "p50": 273709,
+   "p95": 961527,
+   "max": 2301797,
+   "eg": []
+  },
+  "ext|.sas7bcat": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 28
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 28
+    }
+   ],
+   "p50": 678400,
+   "p95": 1742848,
+   "max": 2484736,
+   "eg": []
+  },
+  "ext|.spo": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 5
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 5
+    }
+   ],
+   "p50": 698880,
+   "p95": 1196544,
+   "max": 1228800,
+   "eg": []
+  },
+  "ext|.ini": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 5
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 5
+    }
+   ],
+   "p50": 9,
+   "p95": 9070,
+   "max": 9070,
+   "eg": []
+  },
+  "ext|.sct": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 12545,
+   "p95": 12545,
+   "max": 12545,
+   "eg": []
+  },
+  "ext|.rec": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 19
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 19
+    }
+   ],
+   "p50": 650559,
+   "p95": 1327822,
+   "max": 1455742,
+   "eg": []
+  },
+  "ext|.as": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1150
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1150
+    }
+   ],
+   "p50": 95318,
+   "p95": 885416,
+   "max": 4013343,
+   "eg": []
+  },
+  "ext|.lst": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 19
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 19
+    }
+   ],
+   "p50": 67719,
+   "p95": 88704,
+   "max": 201066,
+   "eg": []
+  },
+  "ext|.dcf": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 19
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 19
+    }
+   ],
+   "p50": 88587,
+   "p95": 527484,
+   "max": 684739,
+   "eg": []
+  },
+  "ext|.mdf": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 495,
+   "p95": 495,
+   "max": 495,
+   "eg": []
+  },
+  "ext|.anm": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 248,
+   "p95": 248,
+   "max": 248,
+   "eg": []
+  },
+  "ext|.mpc": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 58335,
+   "p95": 58335,
+   "max": 58335,
+   "eg": []
+  },
+  "ext|.tab": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 22
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 22
+    }
+   ],
+   "p50": 1093877,
+   "p95": 3462694,
+   "max": 14702877,
+   "eg": []
+  },
+  "ext|.prn": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 4
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 4
+    }
+   ],
+   "p50": 33899,
+   "p95": 46895,
+   "max": 49056,
+   "eg": []
+  },
+  "ext|.qes": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 51621,
+   "p95": 51621,
+   "max": 51621,
+   "eg": []
+  },
+  "ext|.inf": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2
+    }
+   ],
+   "p50": 36,
+   "p95": 36,
+   "max": 40,
+   "eg": []
+  },
+  "ext|.ico": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 766,
+   "p95": 766,
+   "max": 766,
+   "eg": []
+  },
+  "ext|.exe": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 26
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 26
+    }
+   ],
+   "p50": 1016249,
+   "p95": 20798256,
+   "max": 22606384,
+   "eg": []
+  },
+  "ext|.bmp": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 7
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 7
+    }
+   ],
+   "p50": 47562,
+   "p95": 994062,
+   "max": 1216166,
+   "eg": []
+  },
+  "ext|.mid": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 561,
+   "p95": 561,
+   "max": 561,
+   "eg": []
+  },
+  "ext|.bak": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 241
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 241
+    }
+   ],
+   "p50": 78995,
+   "p95": 311395,
+   "max": 1224863744,
+   "eg": []
+  },
+  "ext|.dot": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2
+    }
+   ],
+   "p50": 59392,
+   "p95": 59392,
+   "max": 197120,
+   "eg": []
+  },
+  "ext|.cpg": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 5
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 5
+    }
+   ],
+   "p50": 5,
+   "p95": 5,
+   "max": 5,
+   "eg": []
+  },
+  "ext|.prj": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 5
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 5
+    }
+   ],
+   "p50": 145,
+   "p95": 145,
+   "max": 145,
+   "eg": []
+  },
+  "ext|.sbn": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 3
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 3
+    }
+   ],
+   "p50": 6804,
+   "p95": 6804,
+   "max": 8300,
+   "eg": []
+  },
+  "ext|.sbx": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 3
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 3
+    }
+   ],
+   "p50": 524,
+   "p95": 524,
+   "max": 596,
+   "eg": []
+  },
+  "ext|.shp": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 5
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 5
+    }
+   ],
+   "p50": 23900,
+   "p95": 11992952,
+   "max": 18162596,
+   "eg": []
+  },
+  "ext|.shx": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 5
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 5
+    }
+   ],
+   "p50": 3540,
+   "p95": 5300,
+   "max": 6900,
+   "eg": []
+  },
+  "ext|.dwt": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2
+    }
+   ],
+   "p50": 5996,
+   "p95": 5996,
+   "max": 6367,
+   "eg": []
+  },
+  "ext|.js": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 5
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 5
+    }
+   ],
+   "p50": 2645,
+   "p95": 11896,
+   "max": 11896,
+   "eg": []
+  },
+  "ext|.ivx": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2
+    }
+   ],
+   "p50": 40209,
+   "p95": 40209,
+   "max": 40689,
+   "eg": []
+  },
+  "ext|.ivd": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 438
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 438
+    }
+   ],
+   "p50": 19951,
+   "p95": 180287,
+   "max": 322663,
+   "eg": []
+  },
+  "ext|.dir": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 192,
+   "p95": 192,
+   "max": 192,
+   "eg": []
+  },
+  "ext|.fra": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 238,
+   "p95": 238,
+   "max": 238,
+   "eg": []
+  },
+  "ext|.sql": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 262094,
+   "p95": 262094,
+   "max": 262094,
+   "eg": []
+  },
+  "ext|.gph": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2
+    }
+   ],
+   "p50": 11604,
+   "p95": 11604,
+   "max": 12504,
+   "eg": []
+  },
+  "ext|.lng": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 4
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 4
+    }
+   ],
+   "p50": 15312,
+   "p95": 18202,
+   "max": 18202,
+   "eg": []
+  },
+  "ext|.xlt": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2
+    }
+   ],
+   "p50": 55808,
+   "p95": 55808,
+   "max": 66048,
+   "eg": []
+  },
+  "ext|.fmt": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 4
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 4
+    }
+   ],
+   "p50": 542,
+   "p95": 542,
+   "max": 542,
+   "eg": []
+  },
+  "ext|.wk1": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 4
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 4
+    }
+   ],
+   "p50": 16795,
+   "p95": 20144,
+   "max": 25826,
+   "eg": []
+  },
+  "ext|.var": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 633
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 633
+    }
+   ],
+   "p50": 142,
+   "p95": 548,
+   "max": 3828,
+   "eg": []
+  },
+  "coll|PUF": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 10
+    }
+   ],
+   "colls": [
+    {
+     "k": "PUF",
+     "n": 10
+    }
+   ],
+   "p50": 797853,
+   "p95": 2924248,
+   "max": 17473072,
+   "eg": []
+  },
+  "ext|.mdb": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 11
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 11
+    }
+   ],
+   "p50": 1404928,
+   "p95": 47007744,
+   "max": 178008064,
+   "eg": []
+  },
+  "coll|SHIP": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 7
+    }
+   ],
+   "colls": [
+    {
+     "k": "SHIP",
+     "n": 7
+    }
+   ],
+   "p50": 2855441,
+   "p95": 4251595,
+   "max": 6594665,
+   "eg": []
+  },
+  "ext|.ssp": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 237
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 237
+    }
+   ],
+   "p50": 140880,
+   "p95": 1294240,
+   "max": 8353200,
+   "eg": []
+  },
+  "ext|.ssd": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 159
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 159
+    }
+   ],
+   "p50": 93814,
+   "p95": 2092923,
+   "max": 3873243,
+   "eg": []
+  },
+  "ext|.c11": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 15581,
+   "p95": 15581,
+   "max": 15581,
+   "eg": []
+  },
+  "ext|.c12": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 15786,
+   "p95": 15786,
+   "max": 15786,
+   "eg": []
+  },
+  "ext|.c13": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 16811,
+   "p95": 16811,
+   "max": 16811,
+   "eg": []
+  },
+  "ext|.c14": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 15376,
+   "p95": 15376,
+   "max": 15376,
+   "eg": []
+  },
+  "ext|.c15": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 11481,
+   "p95": 11481,
+   "max": 11481,
+   "eg": []
+  },
+  "ext|.c2": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 7176,
+   "p95": 7176,
+   "max": 7176,
+   "eg": []
+  },
+  "ext|.c31": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 12506,
+   "p95": 12506,
+   "max": 12506,
+   "eg": []
+  },
+  "ext|.c32": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 9636,
+   "p95": 9636,
+   "max": 9636,
+   "eg": []
+  },
+  "ext|.c33": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 7996,
+   "p95": 7996,
+   "max": 7996,
+   "eg": []
+  },
+  "ext|.cr": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 32189,
+   "p95": 32189,
+   "max": 32189,
+   "eg": []
+  },
+  "ext|.hl": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 94711,
+   "p95": 94711,
+   "max": 94711,
+   "eg": []
+  },
+  "ext|.qmd": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 2
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 2
+    }
+   ],
+   "p50": 712,
+   "p95": 712,
+   "max": 712,
+   "eg": []
+  },
+  "ext|.nesstar": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 3
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 3
+    }
+   ],
+   "p50": 9509909,
+   "p95": 9509909,
+   "max": 745660913,
+   "eg": []
+  },
+  "ext|.sd2": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 57
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 57
+    }
+   ],
+   "p50": 434432,
+   "p95": 9330944,
+   "max": 217874688,
+   "eg": []
+  },
+  "ext|.sts": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 180
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 180
+    }
+   ],
+   "p50": 941,
+   "p95": 7395,
+   "max": 29339,
+   "eg": []
+  },
+  "ext|.bat": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 68,
+   "p95": 68,
+   "max": 68,
+   "eg": []
+  },
+  "ext|.me": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 4
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 4
+    }
+   ],
+   "p50": 543,
+   "p95": 546,
+   "max": 546,
+   "eg": []
+  },
+  "ext|.dic": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 6
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 6
+    }
+   ],
+   "p50": 64768,
+   "p95": 76128,
+   "max": 280905,
+   "eg": []
+  },
+  "ext|.missrecode": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 5
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 5
+    }
+   ],
+   "p50": 48,
+   "p95": 48,
+   "max": 48,
+   "eg": []
+  },
+  "ext|.rdf": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 595,
+   "p95": 595,
+   "max": 595,
+   "eg": []
+  },
+  "ext|.rdata": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 7
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 7
+    }
+   ],
+   "p50": 720196,
+   "p95": 1118191,
+   "max": 2721814,
+   "eg": []
+  },
+  "ext|.spv": {
+   "libs": [
+    {
+     "k": "datalib",
+     "n": 14
+    },
+    {
+     "k": "datalib-nut",
+     "n": 8
+    }
+   ],
+   "colls": [
+    {
+     "k": "IPUMS",
+     "n": 14
+    },
+    {
+     "k": "Unharmonized",
+     "n": 8
+    }
+   ],
+   "p50": 194706,
+   "p95": 860127,
+   "max": 1028195,
+   "eg": []
+  },
+  "ext|.dta, comma replace": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 12,
+   "p95": 12,
+   "max": 12,
+   "eg": []
+  },
+  "ext|.smcl": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 4
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 4
+    }
+   ],
+   "p50": 32603,
+   "p95": 37345,
+   "max": 886751,
+   "eg": []
+  },
+  "ext|.info": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 154,
+   "p95": 154,
+   "max": 154,
+   "eg": []
+  },
+  "ext|.wks": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 9117150,
+   "p95": 9117150,
+   "max": 9117150,
+   "eg": []
+  },
+  "ext|.rep": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 219418,
+   "p95": 219418,
+   "max": 219418,
+   "eg": []
+  },
+  "ext|.pgm": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 111,
+   "p95": 111,
+   "max": 111,
+   "eg": []
+  },
+  "ext|.apk": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 14148211,
+   "p95": 14148211,
+   "max": 14148211,
+   "eg": []
+  },
+  "ext|.stpr": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 15809,
+   "p95": 15809,
+   "max": 15809,
+   "eg": []
+  },
+  "ext|.csidx": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 102400,
+   "p95": 102400,
+   "max": 102400,
+   "eg": []
+  },
+  "ext|.csnot": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 3,
+   "p95": 3,
+   "max": 3,
+   "eg": []
+  },
+  "coll|EXT": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 3
+    }
+   ],
+   "colls": [
+    {
+     "k": "EXT",
+     "n": 3
+    }
+   ],
+   "p50": 1880218,
+   "p95": 1880218,
+   "max": 2139862,
+   "eg": []
+  },
+  "ext|.xpt": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 367
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 367
+    }
+   ],
+   "p50": 1090640,
+   "p95": 11722480,
+   "max": 88309280,
+   "eg": []
+  },
+  "ext|.axd": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 3
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 3
+    }
+   ],
+   "p50": 40329,
+   "p95": 40329,
+   "max": 102804,
+   "eg": []
+  },
+  "ext|.zdt": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 1
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 1
+    }
+   ],
+   "p50": 2949,
+   "p95": 2949,
+   "max": 2949,
+   "eg": []
+  },
+  "coll|IPUMS": {
+   "libs": [
+    {
+     "k": "datalib",
+     "n": 3846
+    }
+   ],
+   "colls": [
+    {
+     "k": "IPUMS",
+     "n": 3846
+    }
+   ],
+   "p50": 2328424,
+   "p95": 24918580,
+   "max": 10616081285,
+   "eg": []
+  },
+  "ext|.h": {
+   "libs": [
+    {
+     "k": "datalib",
+     "n": 373
+    }
+   ],
+   "colls": [
+    {
+     "k": "IPUMS",
+     "n": 373
+    }
+   ],
+   "p50": 684,
+   "p95": 5328,
+   "max": 82665,
+   "eg": []
+  }
  },
  "kind": [
   {
@@ -1157,7 +4254,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Archive"
+    "kind": "Archive",
+    "eg": []
    },
    {
     "size": 2725058900,
@@ -1168,7 +4266,8 @@
     "colls": [
      "GLAD"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    },
    {
     "size": 2415166451,
@@ -1179,7 +4278,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    },
    {
     "size": 294371328,
@@ -1190,7 +4290,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    },
    {
     "size": 2008006244,
@@ -1201,7 +4302,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    },
    {
     "size": 655989227,
@@ -1212,7 +4314,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    },
    {
     "size": 161996800,
@@ -1223,7 +4326,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    },
    {
     "size": 543910877,
@@ -1234,7 +4338,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    },
    {
     "size": 104267776,
@@ -1245,7 +4350,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    },
    {
     "size": 98648064,
@@ -1256,7 +4362,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    },
    {
     "size": 74792960,
@@ -1267,7 +4374,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    },
    {
     "size": 528192283,
@@ -1278,7 +4386,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Archive"
+    "kind": "Archive",
+    "eg": []
    },
    {
     "size": 247176846,
@@ -1289,7 +4398,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    },
    {
     "size": 461144059,
@@ -1300,7 +4410,8 @@
     "colls": [
      "Unharmonized"
     ],
-    "kind": "Data"
+    "kind": "Data",
+    "eg": []
    }
   ]
  }
