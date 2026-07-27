@@ -1,0 +1,352 @@
+<title>Microdata archive &mdash; inventory, file types and duplicates</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root {
+  --ground:#FAFAF8; --panel:#FFFFFF; --sunk:#F3F2EE; --line:#E2E1DC;
+  --ink:#1A1D22; --ink-2:#5C6570; --ink-3:#8A8F98;
+  --accent:#2F6F62; --accent-soft:#E4EEEA;
+  --crit:#A3423C; --warn:#B5822E; --info:#4A6E8A; --ok:#4A7C59;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark) { :root {
+  --ground:#12151A; --panel:#191D23; --sunk:#14181D; --line:#2A3038;
+  --ink:#E8EAED; --ink-2:#9AA3AE; --ink-3:#6B7480;
+  --accent:#6FBFAB; --accent-soft:#1C2A28;
+  --crit:#D98078; --warn:#DCAE63; --info:#8AB4D8; --ok:#7FB68E; } }
+:root[data-theme="dark"] {
+  --ground:#12151A; --panel:#191D23; --sunk:#14181D; --line:#2A3038;
+  --ink:#E8EAED; --ink-2:#9AA3AE; --ink-3:#6B7480;
+  --accent:#6FBFAB; --accent-soft:#1C2A28;
+  --crit:#D98078; --warn:#DCAE63; --info:#8AB4D8; --ok:#7FB68E; }
+:root[data-theme="light"] {
+  --ground:#FAFAF8; --panel:#FFFFFF; --sunk:#F3F2EE; --line:#E2E1DC;
+  --ink:#1A1D22; --ink-2:#5C6570; --ink-3:#8A8F98;
+  --accent:#2F6F62; --accent-soft:#E4EEEA;
+  --crit:#A3423C; --warn:#B5822E; --info:#4A6E8A; --ok:#4A7C59; }
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);
+ font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1140px;margin:0 auto;padding:2.25rem 1.5rem 5rem}
+.masthead{display:flex;flex-wrap:wrap;gap:.6rem 2rem;align-items:baseline;
+ border-bottom:2px solid var(--ink);padding-bottom:.85rem}
+.masthead h1{font-family:var(--mono);font-size:1.1rem;font-weight:650;margin:0;
+ letter-spacing:-.01em;text-wrap:balance}
+.masthead .meta{font-family:var(--mono);font-size:.7rem;color:var(--ink-3);
+ letter-spacing:.05em;text-transform:uppercase;margin-left:auto}
+.controls{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center;
+ padding:.9rem 0;border-bottom:1px solid var(--line);margin-bottom:1.75rem}
+.grp{display:flex;gap:.3rem;align-items:center;flex-wrap:wrap}
+.grp>label{font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;
+ text-transform:uppercase;color:var(--ink-3);margin-right:.2rem}
+button{font-family:var(--mono);font-size:.74rem;font-weight:600;color:var(--ink-2);
+ background:var(--panel);border:1px solid var(--line);border-radius:2px;
+ padding:.3rem .6rem;cursor:pointer;letter-spacing:.02em}
+button:hover{border-color:var(--accent);color:var(--accent)}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);
+ color:var(--ground)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.totals{display:grid;gap:1px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+ background:var(--line);border:1px solid var(--line);margin-bottom:2rem}
+.totals div{background:var(--panel);padding:.85rem 1rem}
+.totals dt{font-family:var(--mono);font-size:.64rem;letter-spacing:.07em;
+ text-transform:uppercase;color:var(--ink-3);margin:0 0 .25rem}
+.totals dd{margin:0;font-family:var(--mono);font-size:1.4rem;font-weight:600;
+ font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.totals dd small{font-size:.75rem;font-weight:500;color:var(--ink-2)}
+h2{font-family:var(--mono);font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;
+ color:var(--ink-2);font-weight:650;margin:2.4rem 0 .8rem;padding-bottom:.35rem;
+ border-bottom:1px solid var(--line)}
+h2 .hint{float:right;font-weight:500;text-transform:none;letter-spacing:0;color:var(--ink-3)}
+.panel{background:var(--panel);border:1px solid var(--line)}
+.grid2{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(330px,1fr))}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:300px}
+th,td{text-align:left;padding:.42rem .75rem;border-bottom:1px solid var(--line);font-size:.85rem}
+thead th{font-family:var(--mono);font-size:.63rem;letter-spacing:.07em;text-transform:uppercase;
+ color:var(--ink-3);font-weight:600;white-space:nowrap;cursor:pointer;user-select:none}
+thead th:hover{color:var(--accent)}
+thead th[aria-sort]{color:var(--accent)}
+tbody th{font-family:var(--mono);font-weight:500;white-space:nowrap}
+tr:last-child>*{border-bottom:0}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+td.bar{width:30%;min-width:80px}
+td.bar span{display:block;height:.45rem;background:var(--accent);border-radius:1px}
+td.bar.d span{background:var(--warn)}
+.split{display:flex;height:2rem;overflow:hidden;font-family:var(--mono);font-size:.68rem;
+ font-weight:650;border:1px solid var(--line)}
+.split span{display:flex;align-items:center;justify-content:center;padding:0 .55rem;white-space:nowrap}
+.split .a{background:var(--crit);color:var(--ground)}
+.split .b{background:var(--accent-soft);color:var(--accent)}
+.note{margin:.7rem 0 0;font-size:.82rem;color:var(--ink-2);max-width:70ch}
+.pad{padding:1.1rem 1.2rem}
+.checks{display:flex;flex-direction:column;gap:1px;background:var(--line);
+ border:1px solid var(--line)}
+.check{background:var(--panel);padding:1.05rem 1.2rem 1.15rem;border-left:4px solid var(--line)}
+.check.critical{border-left-color:var(--crit)} .check.warning{border-left-color:var(--warn)}
+.check.info{border-left-color:var(--info)} .check.resolved{border-left-color:var(--ok)}
+.check header{display:grid;grid-template-columns:1fr auto;gap:.25rem 1.4rem;align-items:start;
+ margin-bottom:.6rem}
+.check h3{grid-column:1;margin:0;font-size:1rem;font-weight:620;text-wrap:balance}
+.pill{grid-column:1;justify-self:start;font-family:var(--mono);font-size:.6rem;font-weight:700;
+ letter-spacing:.09em;text-transform:uppercase;padding:.14rem .42rem;border:1px solid currentColor;
+ border-radius:2px}
+.pill.critical{color:var(--crit)} .pill.warning{color:var(--warn)}
+.pill.info{color:var(--info)} .pill.resolved{color:var(--ok)}
+.scale{grid-row:1/span 2;grid-column:2;text-align:right;margin:0;font-family:var(--mono);
+ font-variant-numeric:tabular-nums}
+.scale strong{display:block;font-size:1.3rem;font-weight:650;letter-spacing:-.02em}
+.scale span{font-size:.63rem;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3)}
+.check p.d{margin:0 0 .75rem;max-width:76ch;color:var(--ink-2)}
+dl.kv{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem}
+dl.kv dt{font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;
+ color:var(--ink-3);padding-top:.15rem;white-space:nowrap}
+dl.kv dd{margin:0;font-size:.83rem;color:var(--ink-2);max-width:74ch}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-family:var(--mono);
+ font-size:.68rem;color:var(--ink-3);line-height:1.75}
+[hidden]{display:none!important}
+@media (max-width:620px){
+ .check header{grid-template-columns:1fr}
+ .scale{grid-row:auto;grid-column:1;text-align:left}
+ dl.kv{grid-template-columns:1fr;gap:.1rem} dl.kv dt{padding-top:.45rem}
+}
+@media (prefers-reduced-motion:no-preference){ td.bar span{transition:width .25s ease} }
+</style>
+
+<div class="wrap">
+  <div class="masthead">
+    <h1>Microdata archive &mdash; inventory, file types and duplicates</h1>
+    <p class="meta">snapshot 2026-07-13 &middot; built 2026-07-27 18:45 UTC</p>
+  </div>
+
+  <div class="controls">
+    <div class="grp" id="libs"><label>Library</label></div>
+    <div class="grp" id="views"><label>View</label></div>
+  </div>
+
+  <dl class="totals" id="totals"></dl>
+
+  <section id="v-composition">
+    <h2>Grammar<span class="hint">share of bytes</span></h2>
+    <div class="panel pad">
+      <div class="split" id="gsplit"></div>
+      <p class="note" id="gnote"></p>
+    </div>
+
+    <div class="grid2" style="margin-top:1.25rem">
+      <div><h2>By kind<span class="hint">click a row to hold focus</span></h2>
+        <div class="panel tablewrap"><table id="t-kind"></table></div></div>
+      <div><h2>By section</h2>
+        <div class="panel tablewrap"><table id="t-section"></table></div></div>
+      <div><h2>Data-format folder</h2>
+        <div class="panel tablewrap"><table id="t-format"></table></div></div>
+      <div><h2>Harmonized collection</h2>
+        <div class="panel tablewrap"><table id="t-coll"></table></div></div>
+    </div>
+
+    <h2>File extensions<span class="hint">top 20 by volume</span></h2>
+    <div class="panel tablewrap"><table id="t-ext"></table></div>
+  </section>
+
+  <section id="v-duplicates" hidden>
+    <h2>Duplicate candidates<span class="hint">stage 0 &mdash; identical size, not yet hashed</span></h2>
+    <div class="panel pad">
+      <p class="note" id="dnote" style="margin-top:0"></p>
+      <div class="split" id="dsplit"></div>
+      <p class="note" id="dnote2"></p>
+    </div>
+    <div class="grid2" style="margin-top:1.25rem">
+      <div><h2>Candidates by library</h2>
+        <div class="panel tablewrap"><table id="t-dlib"></table></div></div>
+      <div><h2>Candidates by file kind</h2>
+        <div class="panel tablewrap"><table id="t-dkind"></table></div></div>
+    </div>
+    <h2>Where the groups sit<span class="hint">a group spanning collections is the interesting case</span></h2>
+    <div class="panel tablewrap"><table id="t-dcoll"></table></div>
+    <h2>Largest candidate groups<span class="hint">by bytes beyond the first copy</span></h2>
+    <div class="panel tablewrap"><table id="t-dtop"></table></div>
+  </section>
+
+  <section id="v-checks" hidden>
+    <h2>What needs checking</h2>
+    <div class="checks" id="checks"></div>
+  </section>
+
+  <footer>
+    Aggregates only &mdash; no file paths or filenames are published here; the file-level
+    inventory stays in the private development repository.<br>
+    Duplicate figures are <strong>candidates</strong>: identical size is necessary but not
+    sufficient. Confirming them requires hashing.<br>
+    Source <code>unicef-drp/microdata-archive-dev</code> &middot; rebuild with
+    <code>scripts/07_build_dashboard.py</code>.
+  </footer>
+</div>
+
+<script>
+const C = {"generated_utc":"2026-07-27 18:45","snapshot":"2026-07-13","libraries":["datalib","datalib-edu","datalib-hlt","datalib-nut"],"total":{"n":84530,"b":1019738216375},"grammar":{"in_n":6912,"in_b":151761117804,"off_n":77618,"off_b":867977098571},"kind":[{"lib":"datalib-edu","k":"Data","n":20804,"b":397920641125},{"lib":"datalib-edu","k":"Code","n":745,"b":13821873},{"lib":"datalib-edu","k":"Documentation","n":2121,"b":3793169615},{"lib":"datalib-edu","k":"Archive","n":155,"b":17725218561},{"lib":"datalib-edu","k":"Other","n":264,"b":921235449},{"lib":"datalib-edu","k":"Log","n":5,"b":108797},{"lib":"datalib-hlt","k":"Data","n":621,"b":1248537668},{"lib":"datalib-nut","k":"Code","n":4665,"b":625689811},{"lib":"datalib-nut","k":"Log","n":13,"b":1272008},{"lib":"datalib-nut","k":"Data","n":31114,"b":402099551253},{"lib":"datalib-nut","k":"Documentation","n":5589,"b":2064256050},{"lib":"datalib-nut","k":"Archive","n":4838,"b":115620547284},{"lib":"datalib-nut","k":"Other","n":9484,"b":19943569763},{"lib":"datalib","k":"Data","n":3458,"b":56306276690},{"lib":"datalib","k":"Archive","n":267,"b":1447828671},{"lib":"datalib","k":"Other","n":387,"b":6491757}],"section":[{"lib":"datalib-edu","k":"Data","n":20192,"b":404976392039},{"lib":"datalib-edu","k":"Unstructured","n":823,"b":11440508398},{"lib":"datalib-edu","k":"Documentation","n":3022,"b":3948804437},{"lib":"datalib-edu","k":"Programs","n":57,"b":8490546},{"lib":"datalib-hlt","k":"Data","n":621,"b":1248537668},{"lib":"datalib-nut","k":"Unstructured","n":55429,"b":535799659829},{"lib":"datalib-nut","k":"Data","n":274,"b":4555226340},{"lib":"datalib","k":"Unstructured","n":18,"b":11793158},{"lib":"datalib","k":"Data","n":2629,"b":57567957690},{"lib":"datalib","k":"Programs","n":1465,"b":180846270}],"format":[{"lib":"datalib-edu","k":"Original","n":8466,"b":148018814178},{"lib":"datalib-edu","k":"-","n":6344,"b":109096728669},{"lib":"datalib-edu","k":"Stata","n":9278,"b":163242364966},{"lib":"datalib-edu","k":"Other","n":6,"b":16287607},{"lib":"datalib-hlt","k":"Stata","n":621,"b":1248537668},{"lib":"datalib-nut","k":"-","n":55703,"b":540354886169},{"lib":"datalib","k":"-","n":1483,"b":192639428},{"lib":"datalib","k":"Stata","n":2358,"b":44365449706},{"lib":"datalib","k":"Original","n":271,"b":13202507984}],"coll":[{"lib":"datalib-edu","k":"Unharmonized","n":21669,"b":326279781947},{"lib":"datalib-edu","k":"GLAD","n":2391,"b":93608091790},{"lib":"datalib-edu","k":"HAD","n":15,"b":485977964},{"lib":"datalib-edu","k":"ESCS","n":2,"b":12683},{"lib":"datalib-edu","k":"MEAN","n":2,"b":18574},{"lib":"datalib-edu","k":"DSES","n":15,"b":312462},{"lib":"datalib-hlt","k":"HLT","n":621,"b":1248537668},{"lib":"datalib-nut","k":"Unharmonized","n":55683,"b":540298502752},{"lib":"datalib-nut","k":"PUF","n":10,"b":28284176},{"lib":"datalib-nut","k":"SHIP","n":7,"b":22410368},{"lib":"datalib-nut","k":"EXT","n":3,"b":5688873},{"lib":"datalib","k":"Unharmonized","n":266,"b":1398813872},{"lib":"datalib","k":"IPUMS","n":3846,"b":56361783246}],"ext":[{"lib":"datalib-nut","k":".dta","n":17571,"b":287850498534},{"lib":"datalib-edu","k":".dta","n":11788,"b":254063013515},{"lib":"datalib-nut","k":".zip","n":4651,"b":111970917760},{"lib":"datalib-edu","k":".csv","n":275,"b":95027851748},{"lib":"datalib-nut","k":".sav","n":5763,"b":65647873978},{"lib":"datalib","k":".dta","n":2359,"b":44365792228},{"lib":"datalib-edu","k":".sav","n":6667,"b":31285259190},{"lib":"datalib-nut","k":".sas7bdat","n":2312,"b":21202803808},{"lib":"datalib-edu","k":".zip","n":150,"b":17563920124},{"lib":"datalib-edu","k":".txt","n":154,"b":14824093872},{"lib":"datalib","k":".sav","n":7,"b":11804351730},{"lib":"datalib-nut","k":".csv","n":1326,"b":11187551081},{"lib":"datalib-nut","k":".frq","n":2176,"b":7205280900},{"lib":"datalib-nut","k":".frw","n":2142,"b":7203362714},{"lib":"datalib-nut","k":".dat","n":676,"b":5581735478},{"lib":"datalib-nut","k":".txt","n":463,"b":4617743392},{"lib":"datalib-edu","k":".pdf","n":1775,"b":3661091578},{"lib":"datalib-nut","k":".rar","n":124,"b":2705603053},{"lib":"datalib-nut","k":".xlsx","n":672,"b":2582509458},{"lib":"datalib-nut","k":".dbf","n":141,"b":2149015698},{"lib":"datalib-edu","k":".dat","n":1051,"b":1962241666},{"lib":"datalib-nut","k":".xpt","n":367,"b":1629066400},{"lib":"datalib","k":".zip","n":267,"b":1447828671},{"lib":"datalib-nut","k":".pdf","n":1423,"b":1316658343},{"lib":"datalib-nut","k":".bak","n":241,"b":1252643172},{"lib":"datalib-hlt","k":".dta","n":621,"b":1248537668},{"lib":"datalib-nut","k":".xls","n":1852,"b":1029264002},{"lib":"datalib-nut","k":".7z","n":63,"b":944026471},{"lib":"datalib-nut","k":".map","n":2684,"b":887799554},{"lib":"datalib-edu","k":".tmp","n":1,"b":852672179},{"lib":"datalib-nut","k":".nesstar","n":3,"b":762100041},{"lib":"datalib-nut","k":".doc","n":2834,"b":536559330},{"lib":"datalib-edu","k":".xlsx","n":428,"b":475251802},{"lib":"datalib-nut","k":".sd2","n":57,"b":436300544},{"lib":"datalib-nut","k":".mdb","n":11,"b":277833728},{"lib":"datalib-nut","k":".do","n":1293,"b":269060988},{"lib":"datalib-nut","k":".as","n":1150,"b":256392886},{"lib":"datalib-edu","k":".xls","n":427,"b":231760179},{"lib":"datalib-nut","k":".docx","n":533,"b":184728111},{"lib":"datalib-edu","k":".rar","n":4,"b":159691326},{"lib":"datalib","k":".xlsx","n":1088,"b":135374244},{"lib":"datalib-nut","k":".ssp","n":237,"b":105795440},{"lib":"datalib-nut","k":".exe","n":26,"b":84706415},{"lib":"datalib-nut","k":".dct","n":1390,"b":76547121},{"lib":"datalib-nut","k":"(none)","n":17,"b":76335200},{"lib":"datalib-nut","k":".ssd","n":159,"b":61340796},{"lib":"datalib-edu","k":".docx","n":231,"b":60588078},{"lib":"datalib-edu","k":".pptx","n":12,"b":47384321},{"lib":"datalib-nut","k":".tab","n":22,"b":44492331},{"lib":"datalib-edu","k":".rds","n":9,"b":38446820},{"lib":"datalib-nut","k":".msg","n":44,"b":30728704},{"lib":"datalib-nut","k":".shp","n":5,"b":30209888},{"lib":"datalib-edu","k":".ods","n":10,"b":28140801},{"lib":"datalib-edu","k":".doc","n":96,"b":23360022},{"lib":"datalib-nut","k":".rtf","n":113,"b":21704818},{"lib":"datalib-nut","k":".sas7bcat","n":28,"b":21343744},{"lib":"datalib-nut","k":".ivd","n":438,"b":18089234},{"lib":"datalib-edu","k":".sdb","n":107,"b":17943032},{"lib":"datalib-nut","k":".apk","n":1,"b":14148211},{"lib":"datalib-nut","k":".sps","n":636,"b":13945550},{"lib":"datalib-edu","k":".msg","n":8,"b":12914688},{"lib":"datalib-nut","k":".rec","n":19,"b":12229982},{"lib":"datalib-nut","k":".wks","n":1,"b":9117150},{"lib":"datalib-nut","k":".sas","n":160,"b":8019272},{"lib":"datalib-edu","k":".sps","n":376,"b":7539306},{"lib":"datalib-edu","k":".sas7bdat","n":2,"b":7058432},{"lib":"datalib-nut","k":".xml","n":15,"b":6069479},{"lib":"datalib-nut","k":".rdata","n":7,"b":5809040},{"lib":"datalib","k":".spv","n":14,"b":5710014},{"lib":"datalib-edu","k":".cdt","n":13,"b":5392118},{"lib":"datalib-edu","k":".xlsm","n":2,"b":5306159},{"lib":"datalib-edu","k":".sas","n":192,"b":5006977},{"lib":"datalib-nut","k":".spo","n":5,"b":3801600},{"lib":"datalib-nut","k":".dcf","n":19,"b":3434049},{"lib":"datalib-nut","k":".pptx","n":12,"b":2917795},{"lib":"datalib-nut","k":".bmp","n":7,"b":2503426},{"lib":"datalib-edu","k":".dbf","n":52,"b":2496263},{"lib":"datalib-nut","k":".jpg","n":19,"b":2296767},{"lib":"datalib-nut","k":".spv","n":8,"b":1656352},{"lib":"datalib-edu","k":".7z","n":1,"b":1607111},{"lib":"datalib-nut","k":".lst","n":19,"b":1277703},{"lib":"datalib-nut","k":".log","n":13,"b":1272008},{"lib":"datalib-nut","k":".html","n":644,"b":989825},{"lib":"datalib-edu","k":".download","n":29,"b":975133},{"lib":"datalib-nut","k":".smcl","n":4,"b":973736},{"lib":"datalib","k":".h","n":373,"b":781743},{"lib":"datalib-nut","k":".r","n":29,"b":740027},{"lib":"datalib-nut","k":".download","n":14,"b":716507},{"lib":"datalib-nut","k":".htm","n":30,"b":697828},{"lib":"datalib-edu","k":".dct","n":85,"b":625451},{"lib":"datalib-nut","k":".dic","n":6,"b":608137},{"lib":"datalib-edu","k":".ppt","n":1,"b":505344},{"lib":"datalib","k":".xls","n":3,"b":443392},{"lib":"datalib-edu","k":".do","n":74,"b":424444},{"lib":"datalib-nut","k":".png","n":29,"b":406817},{"lib":"datalib-edu","k":".xml","n":1,"b":357742},{"lib":"datalib-nut","k":".sts","n":180,"b":354519},{"lib":"datalib","k":".csv","n":1,"b":315096},{"lib":"datalib-edu","k":".jpg","n":2,"b":287234},{"lib":"datalib-nut","k":".sql","n":1,"b":262094},{"lib":"datalib-nut","k":".dot","n":2,"b":256512},{"lib":"datalib-edu","k":".r","n":18,"b":225695},{"lib":"datalib-nut","k":".rep","n":1,"b":219418},{"lib":"datalib-nut","k":".axd","n":3,"b":166196},{"lib":"datalib-nut","k":".var","n":633,"b":146520},{"lib":"datalib-nut","k":".prn","n":4,"b":141022},{"lib":"datalib-edu","k":".html","n":4,"b":130099},{"lib":"datalib-edu","k":".css","n":10,"b":123628},{"lib":"datalib-nut","k":".xlt","n":2,"b":121856},{"lib":"datalib-edu","k":".htm","n":2,"b":110173},{"lib":"datalib-edu","k":".log","n":5,"b":108797},{"lib":"datalib-nut","k":".csidx","n":1,"b":102400},{"lib":"datalib-edu","k":".gif","n":3,"b":98719},{"lib":"datalib-nut","k":".hl","n":1,"b":94711},{"lib":"datalib-edu","k":"(none)","n":7,"b":91382},{"lib":"datalib-edu","k":".partial","n":4,"b":82230},{"lib":"datalib-nut","k":".ivx","n":2,"b":80898},{"lib":"datalib-nut","k":".wk1","n":4,"b":79294},{"lib":"datalib-nut","k":".lng","n":4,"b":67028},{"lib":"datalib-nut","k":".mpc","n":1,"b":58335}],"dup":{"groups":9549,"files":29034,"excess_b":85625250955,"span_lib":1017,"span_coll":236,"within_lib":8532,"by_lib":[{"k":"datalib-nut","n":20578,"b":55044061731},{"k":"datalib-edu","n":7853,"b":29947081300},{"k":"datalib","n":596,"b":631128546},{"k":"datalib-hlt","n":7,"b":2979378}],"by_kind":[{"k":"Data","n":15671},{"k":"Documentation","n":5119},{"k":"Other","n":5044},{"k":"Code","n":2472},{"k":"Archive","n":721},{"k":"Log","n":7}],"by_coll":[{"k":"Unharmonized","n":27634,"b":82454648171},{"k":"IPUMS + Unharmonized","n":764,"b":51166175},{"k":"GLAD","n":469,"b":2957673325},{"k":"IPUMS","n":99,"b":254298},{"k":"GLAD + Unharmonized","n":37,"b":64451680},{"k":"HLT + Unharmonized","n":15,"b":5958756},{"k":"DSES + Unharmonized","n":6,"b":47335},{"k":"DSES","n":4,"b":52761},{"k":"GLAD + IPUMS","n":2,"b":462193},{"k":"HAD","n":2,"b":89974649},{"k":"PUF + Unharmonized","n":2,"b":561612}],"top":[{"size":152336981,"copies":21,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Archive"},{"size":2725058900,"copies":2,"libs":["datalib-edu"],"colls":["GLAD"],"kind":"Data"},{"size":2415166451,"copies":2,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Data"},{"size":294371328,"copies":9,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Data"},{"size":2008006244,"copies":2,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Data"},{"size":655989227,"copies":3,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Data"},{"size":161996800,"copies":9,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Data"},{"size":543910877,"copies":3,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Data"},{"size":104267776,"copies":9,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Data"},{"size":98648064,"copies":9,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Data"},{"size":74792960,"copies":9,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Data"},{"size":528192283,"copies":2,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Archive"},{"size":247176846,"copies":3,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Data"},{"size":461144059,"copies":2,"libs":["datalib-nut"],"colls":["Unharmonized"],"kind":"Data"}]}};
+const CHECKS = [{"sev":"critical","state":"open","title":"MICS hhmembers cannot be keyed","scale":"4,887,975","unit":"rows affected","detail":"hh_line_number is empty in 73 of 74 MICS hhmembers modules across 56 countries, while all 78 DHS modules populate it. The roster line is present under respondent_line_number, and svy_id+cluster_id+household_id+respondent_line_number is uniquely identifying.","evidence":"Read hh_line_number from all 152 HLT hhmembers modules; uniqueness verified on one MICS survey across 44,472 rows.","action":"Confirm with the harmonization owner which variable is authoritative. If respondent_line_number is the MICS carrier, this is a one-line collections.yml change rather than 73 module regenerations."},{"sev":"critical","state":"open","title":"Most of the archive is outside the naming grammar","scale":"868","unit":"GB unstructured","detail":"Only 6,912 files parse as CCC_YYYY_SURVEY_vNN_M[_vNN_A_COLL]. The largest library alone holds 540 GB under folder names built from country and survey titles rather than the grammar.","evidence":"Parsed every relpath in the snapshot against the grammar.","action":"This is the IHSN restructuring and it is the main body of work. datalib-nut is the largest single piece and is already verified in staging."},{"sev":"warning","state":"open","title":"Duplicate candidates need confirming","scale":"85.6","unit":"GB recoverable at most","detail":"29,034 files (34.3%) share a size with at least one other. 9,549 size groups, of which 1,017 span libraries and 236 span collections. Same size is necessary but not sufficient, so this is an upper bound.","evidence":"Stage 0 of the cascade, computed from the inventory with no share I/O.","action":"Hash the candidates to confirm. Do NOT partial-hash: cost is per-file latency (~1.4s per open over SMB) not bytes, so reading 128 KB costs the same as 5 MB. The only lever is how many files you open, which is what stage 0 reduced."},{"sev":"warning","state":"open","title":"Adaptations whose declared master is missing","scale":"95","unit":"orphan adaptations","detail":"74 declare a master that does not exist at all; 21 declare a version that does not while another does. The second set is systematic: every adaptation from one regional assessment programme claims master v01 while only v02 is present.","evidence":"Vintage listings for 1,407 surveys across datalib and datalib-edu, each adaptation's declared master matched against what exists.","action":"One regional assessment programme accounts for all 21: a master was superseded and the adaptations' declared parent was never updated. Fix the pointer, not the data."},{"sev":"warning","state":"open","title":"Vintage directories that do not parse","scale":"27","unit":"directories","detail":"Not near-misses: 'wrk' where a version belongs, a Google Drive download folder, four ad-hoc folders under one national learning assessment, a folder where a country code belongs, and a survey folder called 'Data'.","evidence":"Regex over every vintage directory. A first pass reported 42; 15 were the probe refusing hyphens in legitimate acronyms (PISA-D, SEA-PLM).","action":"The last two matter for tooling: the tree is shallower than the grammar in places, so a depth-based walk must flag and continue rather than assume."},{"sev":"info","state":"open","title":"Empty master vintages in datalib-hlt","scale":"60","unit":"empty vintages","detail":"Five empty section folders each. The domain library keeps an empty parent so its adaptation has a declared master, while the real deposit lives in datalib.","evidence":"Inspected the master vintage of surveys present in both libraries.","action":"Intended, but externally indistinguishable from a failed deposit. Record it as a flag so it is not rediscovered as an anomaly on each scan."},{"sev":"resolved","state":"verified","title":"datalib-nut relocation to staging","scale":"55,703","unit":"files verified","detail":"Every file recorded in the snapshot is present under _staging_datalib-nut with an identical size. Nothing missing, nothing added, nothing left behind. 540.4 GB.","evidence":"One recursive walk of the destination compared against the inventory by name and size.","action":"None. This is the safe starting point for the IHSN restructuring."}];
+let LIB = "all", VIEW = "composition";
+const gb = b => (b/1e9).toFixed(b >= 1e10 ? 0 : 1);
+const mb = b => (b/1e6).toFixed(1);
+const n = v => v.toLocaleString("en-US");
+
+function sum(rows) {
+  return rows.reduce((a, r) => [a[0]+r.n, a[1]+r.b], [0, 0]);
+}
+function pick(dim) {
+  const rows = C[dim].filter(r => LIB === "all" || r.lib === LIB);
+  const m = new Map();
+  for (const r of rows) {
+    const cur = m.get(r.k) || {k: r.k, n: 0, b: 0};
+    cur.n += r.n; cur.b += r.b; m.set(r.k, cur);
+  }
+  return [...m.values()].sort((a, b) => b.b - a.b);
+}
+function table(el, rows, cols, barKey, barClass) {
+  const max = Math.max(...rows.map(r => r[barKey] || 0), 1);
+  el.innerHTML =
+    "<thead><tr>" + cols.map(c =>
+      `<th scope="col"${c.num ? ' class="num"' : ""}>${c.h}</th>`).join("") +
+      '<th scope="col"></th></tr></thead><tbody>' +
+    rows.map(r => "<tr>" + cols.map((c, i) =>
+      i === 0 ? `<th scope="row">${c.f(r)}</th>`
+              : `<td class="num">${c.f(r)}</td>`).join("") +
+      `<td class="bar ${barClass || ""}"><span style="width:${100*(r[barKey]||0)/max}%"></span></td></tr>`
+    ).join("") + "</tbody>";
+}
+
+function renderTotals() {
+  const [fn, fb] = sum(C.kind.filter(r => LIB === "all" || r.lib === LIB));
+  const open = CHECKS.filter(c => c.sev === "critical" || c.sev === "warning").length;
+  document.getElementById("totals").innerHTML = `
+    <div><dt>Files</dt><dd>${n(fn)}</dd></div>
+    <div><dt>Size</dt><dd>${gb(fb)}<small> GB</small></dd></div>
+    <div><dt>Duplicate candidates</dt><dd>${n(C.dup.files)}<small> files</small></dd></div>
+    <div><dt>Recoverable at most</dt><dd>${gb(C.dup.excess_b)}<small> GB</small></dd></div>
+    <div><dt>Open checks</dt><dd>${open}<small> of ${CHECKS.length}</small></dd></div>`;
+}
+
+function renderComposition() {
+  const g = C.grammar, t = C.total.b;
+  document.getElementById("gsplit").innerHTML =
+    `<span class="a" style="flex:1 1 auto">unstructured &middot; ${gb(g.off_b)} GB</span>` +
+    `<span class="b" style="flex:0 0 ${(100*g.in_b/t).toFixed(1)}%">in grammar</span>`;
+  document.getElementById("gnote").textContent =
+    `${(100*g.off_b/t).toFixed(0)}% of the archive by volume sits outside the naming grammar: ` +
+    `${n(g.off_n)} files, ${gb(g.off_b)} GB. Only ${n(g.in_n)} files (${gb(g.in_b)} GB) ` +
+    `parse as CCC_YYYY_SURVEY_vNN_M[_vNN_A_COLL]. That number is the scale of the IHSN restructuring.`;
+
+  const cols = [{h:"", f:r=>r.k}, {h:"Files", num:1, f:r=>n(r.n)}, {h:"GB", num:1, f:r=>gb(r.b)}];
+  table(document.getElementById("t-kind"),    pick("kind"),    cols, "b");
+  table(document.getElementById("t-section"), pick("section"), cols, "b");
+  table(document.getElementById("t-format"),  pick("format").filter(r=>r.k!=="-"), cols, "b");
+  table(document.getElementById("t-coll"),    pick("coll"),    cols, "b");
+  table(document.getElementById("t-ext"),     pick("ext").slice(0,20), cols, "b");
+}
+
+function renderDuplicates() {
+  const d = C.dup;
+  document.getElementById("dnote").textContent =
+    `${n(d.files)} files share a size with at least one other — ` +
+    `${(100*d.files/C.total.n).toFixed(1)}% of the archive, in ${n(d.groups)} size groups. ` +
+    `At most ${gb(d.excess_b)} GB is recoverable, since identical size is necessary but not sufficient.`;
+  document.getElementById("dsplit").innerHTML =
+    `<span class="a" style="flex:0 0 ${(100*d.within_lib/d.groups).toFixed(1)}%">within one library &middot; ${n(d.within_lib)}</span>` +
+    `<span class="b" style="flex:1 1 auto">spanning libraries &middot; ${n(d.span_lib)}</span>`;
+  document.getElementById("dnote2").textContent =
+    `${n(d.span_coll)} groups span more than one harmonized collection. Those are the ones worth ` +
+    `looking at first: a copy inside one survey is probably a deposit slip, whereas the same bytes ` +
+    `in two collections may be deliberate — and the remedies differ.`;
+
+  table(document.getElementById("t-dlib"), d.by_lib,
+    [{h:"Library", f:r=>r.k}, {h:"Candidate files", num:1, f:r=>n(r.n)},
+     {h:"GB excess", num:1, f:r=>gb(r.b)}], "n", "d");
+  table(document.getElementById("t-dkind"), d.by_kind,
+    [{h:"Kind", f:r=>r.k}, {h:"Candidate files", num:1, f:r=>n(r.n)}], "n", "d");
+  table(document.getElementById("t-dcoll"), d.by_coll,
+    [{h:"Collection(s) involved", f:r=>r.k}, {h:"Files", num:1, f:r=>n(r.n)},
+     {h:"GB excess", num:1, f:r=>gb(r.b)}], "b", "d");
+
+  const top = document.getElementById("t-dtop");
+  top.innerHTML =
+    '<thead><tr><th scope="col">Size</th><th scope="col" class="num">Copies</th>' +
+    '<th scope="col" class="num">GB excess</th><th scope="col">Kind</th>' +
+    '<th scope="col">Library</th><th scope="col">Collection(s)</th></tr></thead><tbody>' +
+    d.top.map(r => `<tr><th scope="row">${mb(r.size)} MB</th>` +
+      `<td class="num">${r.copies}</td>` +
+      `<td class="num">${gb(r.size*(r.copies-1))}</td>` +
+      `<td>${r.kind}</td><td>${r.libs.join(", ")}</td>` +
+      `<td>${r.colls.join(" + ")}</td></tr>`).join("") + "</tbody>";
+}
+
+function renderChecks() {
+  document.getElementById("checks").innerHTML = CHECKS.map(c => `
+    <article class="check ${c.sev}">
+      <header>
+        <span class="pill ${c.sev}">${c.sev === "resolved" ? "Verified" :
+          c.sev === "info" ? "Informational" : c.sev === "warning" ? "Needs review" : "Critical"}</span>
+        <h3>${c.title}</h3>
+        <p class="scale"><strong>${c.scale}</strong><span>${c.unit}</span></p>
+      </header>
+      <p class="d">${c.detail}</p>
+      <dl class="kv">
+        <dt>Established by</dt><dd>${c.evidence}</dd>
+        <dt>Next action</dt><dd>${c.action}</dd>
+      </dl>
+    </article>`).join("");
+}
+
+function draw() {
+  renderTotals();
+  for (const v of ["composition", "duplicates", "checks"])
+    document.getElementById("v-" + v).hidden = (v !== VIEW);
+  if (VIEW === "composition") renderComposition();
+  if (VIEW === "duplicates") renderDuplicates();
+  if (VIEW === "checks") renderChecks();
+}
+
+function chips(host, items, current, onPick) {
+  for (const [val, label] of items) {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = label;
+    b.setAttribute("aria-pressed", String(val === current()));
+    b.onclick = () => {
+      onPick(val);
+      [...host.querySelectorAll("button")].forEach(x =>
+        x.setAttribute("aria-pressed", String(x === b)));
+      draw();
+    };
+    host.appendChild(b);
+  }
+}
+
+chips(document.getElementById("libs"),
+  [["all", "All"], ...C.libraries.map(l => [l, l])],
+  () => LIB, v => LIB = v);
+chips(document.getElementById("views"),
+  [["composition", "Composition"], ["duplicates", "Duplicates"], ["checks", "Checks"]],
+  () => VIEW, v => VIEW = v);
+
+// Sortable numeric columns, applied to whichever table was clicked.
+document.addEventListener("click", e => {
+  const th = e.target.closest("thead th");
+  if (!th) return;
+  const tbl = th.closest("table"), i = [...th.parentNode.children].indexOf(th);
+  const body = tbl.tBodies[0], rows = [...body.rows];
+  const asc = th.getAttribute("aria-sort") === "descending";
+  [...tbl.tHead.rows[0].cells].forEach(c => c.removeAttribute("aria-sort"));
+  th.setAttribute("aria-sort", asc ? "ascending" : "descending");
+  const val = r => {
+    const t = r.cells[i].textContent.replace(/[, ]/g, "");
+    const f = parseFloat(t);
+    return isNaN(f) ? r.cells[i].textContent.toLowerCase() : f;
+  };
+  rows.sort((a, b) => {
+    const x = val(a), y = val(b);
+    return (x < y ? -1 : x > y ? 1 : 0) * (asc ? 1 : -1);
+  });
+  rows.forEach(r => body.appendChild(r));
+});
+
+draw();
+</script>
