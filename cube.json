@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-07-27 19:01",
+ "generated_utc": "2026-07-29 08:21",
  "snapshot": "2026-07-13",
  "libraries": [
   "datalib",
@@ -18,6 +18,42 @@
   "off_b": 867977098571
  },
  "audience": "public",
+ "status": [
+  {
+   "lib": "datalib-edu",
+   "k": "archived",
+   "n": 24094,
+   "b": 420374195420
+  },
+  {
+   "lib": "datalib-hlt",
+   "k": "archived",
+   "n": 621,
+   "b": 1248537668
+  },
+  {
+   "lib": "datalib-nut",
+   "k": "staging",
+   "n": 55703,
+   "b": 540354886169
+  },
+  {
+   "lib": "datalib",
+   "k": "archived",
+   "n": 4112,
+   "b": 57760597118
+  }
+ ],
+ "status_of": {
+  "datalib": "archived",
+  "datalib-edu": "archived",
+  "datalib-hlt": "archived",
+  "datalib-nut": "staging"
+ },
+ "status_label": {
+  "archived": "In the archive",
+  "staging": "Deposited, awaiting restructuring"
+ },
  "detail": {
   "kind|Data": {
    "libs": [
@@ -183,6 +219,44 @@
    "p50": 1251398,
    "p95": 16035252,
    "max": 5078411548,
+   "eg": []
+  },
+  "status|archived": {
+   "libs": [
+    {
+     "k": "datalib-edu",
+     "n": 24094
+    },
+    {
+     "k": "datalib",
+     "n": 4112
+    },
+    {
+     "k": "datalib-hlt",
+     "n": 621
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 21935
+    },
+    {
+     "k": "IPUMS",
+     "n": 3846
+    },
+    {
+     "k": "GLAD",
+     "n": 2391
+    },
+    {
+     "k": "HLT",
+     "n": 621
+    }
+   ],
+   "p50": 1337795,
+   "p95": 26498021,
+   "max": 10616081285,
    "eg": []
   },
   "ext|.xlsx": {
@@ -1537,6 +1611,36 @@
    "p50": 4788,
    "p95": 4788,
    "max": 5375,
+   "eg": []
+  },
+  "status|staging": {
+   "libs": [
+    {
+     "k": "datalib-nut",
+     "n": 55703
+    }
+   ],
+   "colls": [
+    {
+     "k": "Unharmonized",
+     "n": 55683
+    },
+    {
+     "k": "PUF",
+     "n": 10
+    },
+    {
+     "k": "SHIP",
+     "n": 7
+    },
+    {
+     "k": "EXT",
+     "n": 3
+    }
+   ],
+   "p50": 579208,
+   "p95": 33905233,
+   "max": 5213125543,
    "eg": []
   },
   "ext|.rtf": {
@@ -4138,6 +4242,7 @@
   "excess_b": 85625250955,
   "span_lib": 1017,
   "span_coll": 236,
+  "span_status": 980,
   "within_lib": 8532,
   "by_lib": [
    {
